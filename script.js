@@ -1,5 +1,5 @@
 let t=document.getElementById("timer")
-let end=new Date("March 9,2026 14:20:00").getTime();
+let end=new Date("March 30,2026 23:59:00").getTime();
 let timer=setInterval(()=>{
     let start=new Date().getTime();
     let discount=end-start
